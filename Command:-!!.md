@@ -1,1 +1,1 @@
-asdf
+The !! command is intended to denote that what follows is written in the custom language. This script can be multiple lines long. For more information on programming, see the programming language documentation.
