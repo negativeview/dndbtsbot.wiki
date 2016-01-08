@@ -8,6 +8,8 @@ There are multiple commands for rolling dice. Rolling dice is 90% of what this b
 
 `!2d 7 Attack the darkness` - This command is very much like the above command, but it rolls two twenty-sided dice and uses the lowest of the two results. You may recognize this as the "disadvantage" mechanic from D&D Fifth Edition.
 
+# Roll
+
 `!roll 4d6 + 5` - This does what you'd expect. The dice can be any arbitrary size and you can have any number of modifiers. The output shows all dice rolled individually, like so:
 
 4d6 (4, 4, 4, 5) + 5 = `22`
@@ -23,5 +25,7 @@ There are multiple commands for rolling dice. Rolling dice is 90% of what this b
 `!roll plain 1d20` - Only displays the end result, but also does so without any styling.
 
 `!r 1d20` - You can use !r instead of roll for any of the above commands.
+
+# Rollstats
 
 `!rollstats` - Rolls 4d6 and keeps the highest three. Does this six times. This is one of the ways to generate a character in D&D Fifth Edition.
