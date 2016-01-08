@@ -1,1 +1,1 @@
-[!!](Command:-!!) - Enters "real programming" mode.  
+[!!](https://github.com/negativeview/dndbtsbot/wiki/Command:-!!) - Enters "real programming" mode.  
