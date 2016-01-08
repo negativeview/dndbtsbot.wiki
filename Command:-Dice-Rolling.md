@@ -12,6 +12,16 @@ There are multiple commands for rolling dice. Rolling dice is 90% of what this b
 
 4d6 (4, 4, 4, 5) + 5 = `22`
 
-[!r](Command:-!r) - A shorthand for !roll  
-[!roll](Command:-!roll) - Rolls dice, handles a lot of different types of rolls  
-[!rollstats](Command:-!rollstats) - Rolls four d6s and takes the highest three. Does this six times.  
+`!roll 4d6 + 1d20` - The system supports mixing dice types just fine.
+
+`!roll 4d6kh3` - Roll four d6 and keep the highest three.
+
+`!roll 2d20-H` - If you only want to keep one, you can use -H to keep the highest or -L to keep the lowest.
+
+`!roll simple 1d20` - Only displays the end result, not the dice used to get there.
+
+`!roll plain 1d20` - Only displays the end result, but also does so without any styling.
+
+`!r 1d20` - You can use !r instead of roll for any of the above commands.
+
+`!rollstats` - Rolls 4d6 and keeps the highest three. Does this six times. This is one of the ways to generate a character in D&D Fifth Edition.
