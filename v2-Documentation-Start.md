@@ -6,7 +6,7 @@ To output something, the function is called echo. You would use it like this: `!
 
 **new Character**
 
-To create a new character, this is what I'd have you run so far (though this is subject to change): `!! user.character = new Character("5e");`. I am planning on supporting multiple types of character sheets. So far 5e is easily the most fully developed.
+To create a new character, this is what I'd have you run so far (though this is subject to change): `!! user.character = new Character("5e", "Steve'e");`. I am planning on supporting multiple types of character sheets. So far 5e is easily the most fully developed.
 
 **Altering a character**
 
@@ -14,7 +14,7 @@ You can see what your character looks like currently with `echo(user.character);
 
 You can also set your strength, dex, etc. on character creation by doing this:
 
-`!! user.character = new Character("5e", {str: 8, dex: 14, con: 16, int: 10, wis: 12, cha: 18});`
+`!! user.character = new Character("5e", "Steve'e", {str: 8, dex: 14, con: 16, int: 10, wis: 12, cha: 18});`
 
 **Adding Armor**
 
