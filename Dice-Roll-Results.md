@@ -10,9 +10,11 @@ For more advanced usage though, you will have to understand what properties are 
 
 There are several different types of tokens:
 
-DieToken
-+/-
-NumberToken
+[DieToken]
+
+[PlusMinusToken]
+
+[NumberToken]
 
 # string
 
