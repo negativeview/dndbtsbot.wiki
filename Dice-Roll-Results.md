@@ -8,6 +8,12 @@ For more advanced usage though, you will have to understand what properties are 
 
 `tokens` is an array of top-level items that went into this roll. In the simple case of rolling `1d20`, you would have but a single token: the actual die being rolled. Even in the case of `2d20`, you only have a single token (though that token now has sub-tokens to represent each die). But if you get into `1d20+5`, you now have three tokens: one to represent the die, one to represent the +, and one to represent the static number of 5. Each of these tokens are different.
 
+There are several different types of tokens:
+
+DieToken
++/-
+NumberToken
+
 # string
 
 This is the string that would have been executed if you just did a `roll` command instead of entering JavaScript mode.
